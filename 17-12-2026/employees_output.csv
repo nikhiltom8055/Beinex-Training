@@ -1,0 +1,6 @@
+Name,Department,Age,Salary,Annual_Salary,Salary_Band,Department_Code,Salary_After_Bonus
+Arun,IT,25,30000,360000,Standard,D01,32000
+Meera,HR,28,45000,540000,High,D02,47000
+Rahul,IT,26,35000,420000,Standard,D01,37000
+Anjali,Finance,32,50000,600000,High,D03,52000
+John,HR,29,40000,480000,High,D02,42000

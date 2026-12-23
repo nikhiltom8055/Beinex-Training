@@ -1,10 +1,4 @@
--- ============================================
--- SIMPLE SQL INTERMEDIATE PRACTICE
--- Database: company_db
--- Tool: DBeaver / PostgreSQL
--- Topics: Aggregate Functions, GROUP BY, HAVING,
---         Primary Key, Foreign Key, JOINs, Subqueries
--- ============================================
+
 
 -- 1. CREATE TABLES
 
@@ -125,6 +119,3 @@ WHERE salary = (
     FROM employees
 );
 
--- ============================================
--- END OF SIMPLE SQL INTERMEDIATE PRACTICE
--- ============================================

@@ -92,11 +92,6 @@ Each query from `sql_practice.sql` was executed in DBeaver against `company_db`,
 ### 12. Subquery – Highest Salary
 ![Subquery highest salary](Outputs/Screenshot%202026-12-23%20094235.png)
 
-## How to run
-1. Connect DBeaver to `company_db`.
-2. Open and execute `sql_intermediate_simple_practice.sql` from top to bottom.
-3. Review the query results and compare with the verified outputs in `Outputs/`.
-4. Commit and push the SQL script, learning notes, README, and `Outputs/` screenshots to GitHub.
 
 ## Learning outcome
 Practiced SQL aggregate functions, grouping, filtering groups, relational keys (`PRIMARY KEY` and `FOREIGN KEY`), four join types (`INNER`, `LEFT`, `RIGHT`, `FULL OUTER`), and subqueries.
